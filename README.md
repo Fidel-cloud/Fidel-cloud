@@ -3,9 +3,7 @@
 </div>
 
 ---
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fidel-cloud&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
-</div>
+
 # 👋 Hi, I'm Fidel Chamwaura
 ### Full Stack Developer | Software Engineer | Network Engineer
 
