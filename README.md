@@ -1,10 +1,8 @@
 <div align="center">
 
-<div align="center">
 
 <img src="./fidel-chamwaura-banner.png" width="100%" alt="Fidel Chamwaura - Developer Banner"/>
 
-</div>
 
 ---
 
