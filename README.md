@@ -1,5 +1,13 @@
 <div align="center">
 
+<div align="center">
+
+<img src="./fidel-chamwaura-banner.png" width="100%" alt="Fidel Chamwaura - Developer Banner"/>
+
+</div>
+
+---
+
 # 👋 Hi, I'm Fidel Chamwaura
 
 ### Full Stack Developer | Software Engineer | Network Engineer
