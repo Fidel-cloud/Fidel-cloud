@@ -197,11 +197,21 @@ Contributing to the design, development, deployment, and maintenance of digital 
 ## 📊 GitHub Statistics
 
 <div align="center">
-   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fidel-cloud&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Fidel-cloud&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Fidel's GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fidel-cloud&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-  <br/>
-  <img src="https://github-profile-trophy.vercel.app/?username=Fidel-cloud&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies"/>
+
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Fidel-cloud&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fidel-cloud&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+
+</div>
+
+---
+
+## 📈 Coding Activity
+
+<div align="center">
+
+![GitHub Contributions](https://ghchart.rshah.org/409ba5/Fidel-cloud)
+
 </div>
 
 ---
