@@ -194,18 +194,25 @@ Contributing to the design, development, deployment, and maintenance of digital 
 
 ---
 
-## 📊 GitHub Statistics
+## 🧩 Engineering Capabilities
 
-<div align="center">
+| Area | Capabilities |
+|---|---|
+| **Full Stack Development** | Building responsive web applications, frontend interfaces, backend services, and complete business solutions. |
+| **Backend & API Development** | Designing REST APIs, implementing application logic, authentication, and system integrations. |
+| **Database Engineering** | Database design, data modelling, query management, and application data integration. |
+| **SaaS & Business Systems** | Developing subscription-based platforms, management information systems, invoicing solutions, and workflow automation. |
+| **Networking & Infrastructure** | Network configuration, troubleshooting, infrastructure support, and network administration. |
+| **Cloud & Deployment** | Application deployment, hosting configuration, environment management, and production troubleshooting. |
+| **System Integration** | Connecting applications, databases, payment services, and third-party APIs to create integrated solutions. |
+| **Technical Support** | Diagnosing technical issues, maintaining systems, and providing IT support. |
 
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Fidel-cloud&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+### ⚙️ Engineering Approach
 
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fidel-cloud&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-
-</div>
-
----
-
+- Build practical solutions around real business requirements.
+- Prioritise maintainability, reliability, security, and scalability.
+- Design systems with clear workflows and user-friendly interfaces.
+- Focus on solving problems through technology and continuous learning.
 ## 📈 Coding Activity
 
 <div align="center">
