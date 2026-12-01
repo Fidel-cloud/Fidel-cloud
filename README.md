@@ -213,15 +213,7 @@ Contributing to the design, development, deployment, and maintenance of digital 
 - Prioritise maintainability, reliability, security, and scalability.
 - Design systems with clear workflows and user-friendly interfaces.
 - Focus on solving problems through technology and continuous learning.
-## 📈 Coding Activity
 
-<div align="center">
-
-![GitHub Contributions](https://ghchart.rshah.org/409ba5/Fidel-cloud)
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
