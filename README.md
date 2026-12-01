@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="fidel-chamwaura-banner.png" width="100%" alt="Fidel Chamwaura Developer Banner"/>
+  <img src="./Fidel%20Chamwaura%20Digital%20Solutions%20Banner.png" width="100%" alt="Fidel Chamwaura Developer Banner"/>
 </div>
 
 ---
